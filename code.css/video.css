@@ -1,0 +1,83 @@
+/* Responsive Design */
+    @media(max-width:800px) {
+        .video-grid{
+        display:grid;
+        grid-template-columns: 1fr 1fr;}}
+
+    @media(min-width:801px) and (max-width:1199px) {
+        .video-grid{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;}}
+
+    @media(min-width:1200px) {
+        .video-grid{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;}}
+
+/* Videos Presentation */
+    .video-grid{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 10px;
+        row-gap:40px;
+        /* This line using inheritance points a pointer as a cursor on the entire part */
+        cursor: pointer;}
+
+    /* Video Preview */
+    .thumbnail-row{
+        position:relative;}
+
+    .thumbnail{
+        width:100%;
+        border-color:whitesmoke;
+        border-style:solid;}
+
+    .time-stamp{
+        font-size: 14px;
+        font-family: Arial;
+        font-weight: 700;
+        color:white;
+
+        background-color: black;
+        padding: 4px;
+
+        border-radius: 2px;
+        
+        position: absolute;
+        bottom:8px;
+        right:5px;}
+
+    /* About Creator */
+    .channel-pic{
+        display:inline-block;
+        width:40px;
+        vertical-align: top;}
+
+    .profile-picture{
+        width:40px;
+        border-radius: 40px;}
+
+    /* About Video */
+
+    .about{
+        display: inline-block;}
+
+    .video-title{
+        width:250px;
+        font-size: 16px;
+        margin-top: 5px;
+        font-weight: 700;
+        line-height: 19px;
+        margin-bottom: 6px;}
+
+    .channel{
+        color: rgb(70, 69, 69);
+        margin-top: 2px;
+        margin-bottom: 4px;}
+
+    .video-stats{
+        color: rgb(70, 69, 69);
+        margin-top: 1px;
+        margin-bottom:1px;}   
+
+

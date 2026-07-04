@@ -1,0 +1,166 @@
+/* z-index helps to bring the things over each other */
+/* More the z-index more front is the content */
+.header{
+    padding-right:10px ;
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    height:60px;
+    margin-bottom: 7px;
+    cursor: pointer;
+
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    background-color: white;
+    z-index: 20;
+
+    border-bottom:2px solid rgb(230, 230, 230);}
+/* Left Section */
+    .left-section{
+        display:flex;
+        align-items: center;
+        justify-content: space-between;}
+
+    .hamburger-menu{
+        width:36px;
+        height:24px;
+        margin-left: 24px;
+        margin-right: 20px;}
+
+    .youtube-logo{
+        width:110px;
+        height: 20px;
+        margin-right: 10px;}
+
+/* Middle Section */
+    .middle-section{
+        flex:1;
+        max-width:550px;
+        display:flex;
+        align-items: center;}
+
+    /* Width:0 is used to minimse the length of search bar to its maximum when the page is resized */
+    .search-bar{
+        flex: 1;
+        height: 34px;
+        background-color:rgb(240, 240, 240);
+        font-size: 16px;
+        padding-left: 10px;
+        
+        border-style: solid;
+        border-color: rgb(192, 192, 192);
+        border-radius: 2px;
+        box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+
+        width:0}
+
+    .search-bar::placeholder{
+        font-family: arial;
+        font-size:18px;}
+
+    .search-button{
+        height:40px;
+        width: 60px;
+        background-color: rgb(240, 240, 240);
+
+        margin-left: -2px;
+        margin-right: 10px;
+
+        border-style: solid;
+        border-color: rgb(192, 192, 192);
+        border-radius: 2px;
+        box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+        
+        cursor: pointer;
+
+        position: relative;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;}
+
+    .search-pic{
+        height:24px;}
+
+/* Tootltips: position absolute in position relative */
+    .tooltips-container{
+        background-color: gray;
+        color: white;
+        padding:4px 8px 4px 8px;
+        font-family: arial;
+        position:absolute;
+        bottom: -30px;
+        white-space: nowrap;
+        opacity: 0;
+        pointer-events: none;
+        transform: opacity 0.09s;}
+
+/* Multiple css selector used at once */
+    .search-button:hover .tooltips-container,
+    .voice-class:hover .tooltips-container,
+    .container:hover .tooltips-container,
+    .number-of-notifications-picture:hover .tooltips-container
+        {opacity: 1;}
+
+    
+    
+    .voice-class{
+        height: 40px;
+        border-radius: 20px;
+        border-style: solid;
+        background-color: rgb(240, 240, 240);
+        border-color: rgb(192, 192, 192);
+        box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+
+        position: relative;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;}
+    .voice-search-button{ 
+        height:24px;
+        cursor: pointer;}
+
+/* Right Section */
+    .right-section{
+        width:200px;
+        display:flex;
+        align-items: center;
+        justify-content: space-between;}
+
+    .container{
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center; }
+    
+    .upload{
+        height: 24px;}
+
+    .apps{ 
+        height: 24px;}
+
+    .number-of-notifications-picture{
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;}
+    
+    .notifications{
+        height:24px;}
+
+    .number-of-notifications{
+        position: absolute;
+        top:0;
+        right:-6px;
+        background-color: rgb(200, 0, 0);
+        color:white;
+        font-family:arial;
+        font-size: 11px;
+        padding: 2px 5px 2px 5px;
+        border-radius: 10px;}
+    
+    .profile-photo{
+        height: 34px;}
